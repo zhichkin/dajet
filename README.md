@@ -1,5 +1,16 @@
 # DaJet - язык интеграции
 
+> *Разработка данной версии заморожена!*
+> 
+> Новая версия DaJet является развитием этого репозитория, синтаксис DaJet Script 2.0 почти полностью совместим с текущей версией.
+> Основным отличием является использование более совершенных версий библиотек DaJet Metadata 5 и DaJet Scripting 2. 
+> Актуальные репозитории новой версии DaJet:
+> - [DaJet Metadata](https://github.com/zhichkin/dajet-metadata)
+> - [DaJet Scripting](https://github.com/zhichkin/dajet-scripting)
+> - [DaJet HTTP Server](https://github.com/zhichkin/dajet-http-server)
+> - [DaJet Studio](https://github.com/zhichkin/dajet-studio)
+> - [DaJet MCP Server](https://github.com/zhichkin/dajet-mcp-server)
+
 [Документация](https://zhichkin.github.io/)
 
 DaJet Script – это расширяемый SQL-подобный язык программирования для организации обмена данными между узлами интеграции. Узлами интеграции в контексте платформы DaJet называются базы данных Sqlite, PostgreSQL или Microsoft SQL Server, в том числе 1С:Предприятие 8, брокеры сообщений RabbitMQ или Apache Kafka, а также Web API сервисы (в том числе сервера DaJet).
